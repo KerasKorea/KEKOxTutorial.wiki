@@ -6,16 +6,17 @@
 * 프로젝트 후반에 용어는 일괄 수정하겠습니다.
 * 자주 확인하고 업데이트해서 알찬 용어집을 만들어 보아요 📖
 
-|**Terminology**       |**Option1**           |**Option2**           |비고                   |
-|:---------------------|:---------------------|:---------------------|:---------------------|
-|Keras                 |케라스                  |                      | 
-|Tutorial              |튜토리얼                 |                     | 
-|Neural Network        |뉴럴 네트워크             |신경망                  |                     |
-|Numpy|
-|Array|
-|Dataset|
-|Training Set|
-|Test Set|
-|Classify|
-|Grayscale|
-|Image|
+|**no**|**Terminology**       |**Option**            |**note** |
+|--|:---------------------|:---------------------|:---------|
+|001|Keras                 |케라스                  |           |
+|002|Tutorial              |튜토리얼                 |          | 
+|003|Neural Network        |뉴럴 네트워크, 신경망        |          |
+|004|Numpy|
+|005|Array|
+|006|Dataset|
+|007|Training Set|
+|008|Test Set|
+|009|Classify|
+|010|Classifier|
+|011|Grayscale|
+|012|Image|
