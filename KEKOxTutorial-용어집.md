@@ -20,3 +20,4 @@
 |010|Classifier|분류기
 |011|Grayscale|흑백, 그레이스케일
 |012|Image|영상, 이미지|
+|013|categories|카테고리|
