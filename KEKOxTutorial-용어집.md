@@ -11,12 +11,12 @@
 |001|Keras                 |케라스                  |           |
 |002|Tutorial              |튜토리얼                 |          | 
 |003|Neural Network        |뉴럴 네트워크, 신경망        |          |
-|004|Numpy|
-|005|Array|
-|006|Dataset|
-|007|Training Set|
-|008|Test Set|
-|009|Classify|
-|010|Classifier|
-|011|Grayscale|
-|012|Image|
+|004|Numpy|넘파이
+|005|Array|어레이, 행렬
+|006|Dataset|데이터 셋, 데이터 집합
+|007|Training Set|트레인 셋, 학습 셋, 학습 집합
+|008|Test Set| 테스트 집합, 테스트 셋, 시험 집합
+|009|Classify|분류(하다)
+|010|Classifier|분류기
+|011|Grayscale|흑백, 그레이스케일
+|012|Image|영상, 이미지|
