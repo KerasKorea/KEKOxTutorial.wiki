@@ -16,3 +16,6 @@
 |Dataset|
 |Training Set|
 |Test Set|
+|Classify|
+|Grayscale|
+|Image|
