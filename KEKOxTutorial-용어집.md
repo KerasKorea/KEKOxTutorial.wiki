@@ -11,3 +11,8 @@
 |Keras                 |케라스                  |                      | 
 |Tutorial              |튜토리얼                 |                     | 
 |Neural Network        |뉴럴 네트워크             |신경망                  |                     |
+|Numpy|
+|Array|
+|Dataset|
+|Training Set|
+|Test Set|
