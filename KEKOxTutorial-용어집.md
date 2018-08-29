@@ -20,11 +20,7 @@
 |010|Classifier|분류기
 |011|Grayscale|흑백, 그레이스케일
 |012|Image|영상, 이미지|
-<<<<<<< HEAD
-|013|categories|카테고리, 범주|
+|013|Category|카테고리, 범주|
 |014|Optimizer|
 |015|Loss|
 |016|Loss function|
-=======
-|013|Category|카테고리, 범주|
->>>>>>> b0815b53b088c77c515d5ca0855f0cf5a9b8b8ae
