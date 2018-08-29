@@ -24,4 +24,4 @@
 |014|Optimizer|
 |015|Loss|
 |016|Loss function|
-|017|encoder|
+|017|Encoder|
