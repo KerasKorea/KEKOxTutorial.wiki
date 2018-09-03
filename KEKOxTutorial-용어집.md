@@ -25,3 +25,4 @@
 |015|Loss|
 |016|Loss function|
 |017|Encoder|
+|018|Overfitting|과적합,과대적합|
