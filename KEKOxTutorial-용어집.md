@@ -25,4 +25,18 @@
 |015|Loss|
 |016|Loss function|
 |017|Encoder|
-|018|Overfitting|과적합,과대적합|
+|018|Overfitting|과적합, 과대적합|
+|019|Unsupervised learning|비지도 학습|
+|020|Supervised learning|지도 학습|
+|021|Dropout|드롭아웃|
+|022|Batch normalization|배치 정규화|
+|023|Input layer|입력층|
+|024|Output layer|출력층|
+|025|Hidden layer|은닉층|
+|026|Deep learning|딥러닝|
+|027|Artificial Neural Network|인공 신경망|
+|028|Deep Neural Network|심층 신경망|
+|029|Convolutional Neural Network|합성곱 신경망|
+|030|Recurrent Neural Network|순환 신경망|
+|031|Time-series data|시계열 데이터|
+|032|Long-Short term Memory|장단기 메모리|
